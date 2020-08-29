@@ -23,6 +23,11 @@ You can easily add new fonts to your application, using [GLCD Font Creator](http
     canvas.printFixed(0,  8, "Hello", STYLE_NORMAL);
 ```
 
+## Creating new font from [BDF](https://en.wikipedia.org/wiki/Glyph_Bitmap_Distribution_Format) format
+
+Please, use this useful tool developed by [mayopan](https://github.com/mayopan/bdf2lcdgfx):
+[Link to font converter with instructions](https://github.com/mayopan/bdf2lcdgfx)
+
 ## Creating new font directly from ttf font file (fixed width and variable size fonts)
 
 You can easily add new fonts to your application, generating font directly from TTF font file.

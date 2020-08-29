@@ -1,6 +1,15 @@
 # How to create new font for the library
 The library supports different font formats. To get exact information on font formats supported, please refer to API.
 
+[tocstart]: # (toc start)
+
+  * [Creating new font using GLCD Font Creator (fixed width fonts)](#creating-new-font-using-GLCD-font-creator-fixed-width-fonts)
+  * [Creating new font from BDF format](#creating-new-font-from-BDF-format)
+  * [Creating new font directly from ttf font file (fixed width and variable size fonts)](#creating-new-font-directly-from-ttf-font-file-fixed-width-and-variable-size-fonts)
+  * [Use online font creator for the library](#use-online-font-creator-for-the-library)
+
+[tocend]: # (toc end)
+
 ## Creating new font using GLCD Font Creator (fixed width fonts)
 
 You can easily add new fonts to your application, using [GLCD Font Creator](https://www.mikroe.com/glcd-font-creator) application.
